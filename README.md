@@ -45,7 +45,7 @@ I’m Dinesh, an AI engineer from Malaysia. I like to travel, teach chess, and s
 ![TypeScript](https://img.shields.io/badge/TypeScript-245C9F?style=for-the-badge&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-252A34?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-176680?style=for-the-badge&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315477?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Cloud & workflow**  
-<a href="https://aws.amazon.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="Amazon Web Services logo" width="40" height="28" /></a>
+<a href="https://aws.amazon.com/"><img src="./assets/aws.svg" alt="Amazon Web Services logo" width="91" height="28" /></a>
 ![Docker](https://img.shields.io/badge/Docker-24608A?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-873D2F?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-343A48?style=for-the-badge&logo=github&logoColor=white)
 
 **Also in my toolkit:** Bedrock · Lambda · SQS · S3 · CloudWatch · Optuna · XGBoost · SHAP · pgvector
@@ -57,7 +57,7 @@ I’m Dinesh, an AI engineer from Malaysia. I like to travel, teach chess, and s
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dineshmc1&amp;theme=github_dark" alt="Public repositories by language" width="390" />
 </p>
 <p align="center">
-  <a href="https://github.com/dineshmc1#js-contribution-activity"><img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshmc1&amp;theme=github-compact&amp;hide_border=true&amp;custom_title=Contribution%20activity" alt="Daily GitHub contribution graph for the last 31 days" width="100%" /></a>
+  <a href="https://github.com/dineshmc1#js-contribution-activity"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dineshmc1&amp;theme=github_dark" alt="GitHub contribution activity graph" width="100%" /></a>
 </p>
 
 [GitHub contribution history ↗](https://github.com/dineshmc1#js-contribution-activity) · [All repositories ↗](https://github.com/dineshmc1?tab=repositories)
