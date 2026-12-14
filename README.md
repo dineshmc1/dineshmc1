@@ -39,4 +39,4 @@ I build systems that take AI past the demo: retrieval and ranking, practical mac
 [![AutoNexus stars](https://img.shields.io/github/stars/dineshmc1/AutoNexus?style=flat-square&logo=github&label=AutoNexus%20stars)](https://github.com/dineshmc1/AutoNexus/stargazers)
 [![AutoNexus on PyPI](https://img.shields.io/pypi/v/AutoNexus?style=flat-square&logo=pypi&label=AutoNexus%20release)](https://pypi.org/project/AutoNexus/)
 
-[Contribution calendar and activity ↓](https://github.com/dineshmc1#contribution-activity) · [Browse my repositories →](https://github.com/dineshmc1?tab=repositories)
+[Contribution calendar and activity ↓](https://github.com/dineshmc1#js-contribution-activity) · [Browse my repositories →](https://github.com/dineshmc1?tab=repositories)
